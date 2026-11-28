@@ -1,7 +1,7 @@
 class Venmo < Formula
   desc "Unofficial Venmo command-line client"
   homepage "https://github.com/jeph/venmo-cli"
-  version "0.0.21"
+  version "0.0.22"
   license "MIT"
 
   on_macos do
@@ -9,24 +9,24 @@ class Venmo < Formula
 
     on_arm do
       url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "abc5294b1e207c5c1de2927711585c2ca815a8373c8692426355665d792b9c36"
+      sha256 "9be9eaf529127e1bc39dd921220248d651ef2e1d9a8979f950230868f4ef1f22"
     end
 
     on_intel do
       url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "6635b37784fca50cf7154fca60d2f6520b465db5ee97a8973717699b5ce3d610"
+      sha256 "2daff04942521163850e586d51dbdd3c29ebc9451bfc2ca8a0b2522b95dc020e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c48e034fdba1b16d19c94e8d865e59fb1b0eded0cc891363e5b82b7473783e2d"
+      sha256 "206b3c3596b7a08dc22f876f8d66c10ee8fcef1a7ade22d82e60a147276222e4"
     end
 
     on_intel do
       url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "760cb298702908f4ad425c6cb59c929af21bf6f25ea0e94e02ecb84efa43fcd8"
+      sha256 "02512d1d6df171359c71bf478de1f16829556c3a0616042437d76c68350d0c07"
     end
   end
 
