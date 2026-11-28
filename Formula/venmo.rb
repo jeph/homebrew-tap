@@ -1,32 +1,32 @@
 class Venmo < Formula
   desc "Unofficial Venmo command-line client"
-  homepage "https://github.com/jeph/venmo-cli"
-  version "0.0.26"
+  homepage "https://github.com/jeph/venmo"
+  version "0.0.27"
   license "MIT"
 
   on_macos do
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "d9d095f920bea032994ade6e77e6ab8a2e565fac7923bf87a7e87a45715611f7"
+      url "https://github.com/jeph/venmo/releases/download/v#{version}/venmo-v#{version}-aarch64-apple-darwin.tar.gz"
+      sha256 "9a607967c45dd8eae233f59e90c6186802d66428fab54b2e27014e4f2020e988"
     end
 
     on_intel do
-      url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "8a16e6797914f27c81426cfe9fbd02dd5b644092874e050f8bf917d8e77b2922"
+      url "https://github.com/jeph/venmo/releases/download/v#{version}/venmo-v#{version}-x86_64-apple-darwin.tar.gz"
+      sha256 "98be2087f8cc3942025ce77e4f7aa317b757e89ca87f0e798ac90982f2e4aa9a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c3976e01fc18544e4bd870a14dbf43d87864d27b79bd2fedc22d5008b304eb51"
+      url "https://github.com/jeph/venmo/releases/download/v#{version}/venmo-v#{version}-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "af15e0704acd62ff3d9b49dcff34d6f2948f3b79d33c390cb2593856febe8faf"
     end
 
     on_intel do
-      url "https://github.com/jeph/venmo-cli/releases/download/v#{version}/venmo-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7be80d6d32b9b9519e75c329b8a2eb482a16270bb46c3a8ef0cac9377e38b7f9"
+      url "https://github.com/jeph/venmo/releases/download/v#{version}/venmo-v#{version}-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f7f5533cae211f01dbf7c795df1d7be177ca7a9dda032d4260fbf5c79ec255fc"
     end
   end
 
