@@ -1,6 +1,6 @@
 cask "casper" do
-  version "0.0.35"
-  sha256 "47b45c02e627b48aff77264cc15af5453ccee8163ec5f1326d15d505fd319656"
+  version "0.0.36"
+  sha256 "f5fc051e68fb608cb47eedf25558053c038d357b749783ec4f427fcd1d165c0d"
 
   url "https://github.com/jeph/casper/releases/download/v#{version}/Casper-#{version}.dmg"
   name "Casper"
