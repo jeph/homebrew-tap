@@ -1,6 +1,6 @@
 cask "apollo" do
-  version "0.1.8"
-  sha256 "8ceee5ae6d86424553bf67b2aa23ef34e959a1690602a0693d615342d0e237c8"
+  version "0.1.9"
+  sha256 "8292fbef8446821bcab176d9b169656892cdf569da66a0eca783cd737fbeac38"
 
   url "https://github.com/jeph/apollo/releases/download/v#{version}/apollo-v#{version}-macos-universal.dmg"
   name "Apollo"
