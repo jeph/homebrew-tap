@@ -7,7 +7,7 @@ cask "apollo" do
   desc "Encrypted chat client for Hermes Agent"
   homepage "https://github.com/jeph/apollo"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Apollo.app"
 
