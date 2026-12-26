@@ -1,6 +1,6 @@
 cask "apollo" do
-  version "0.1.52"
-  sha256 "511b662e67f542e1a8a970e2152f9781867d99c55e5d0f8c04daf0e358f0bb73"
+  version "0.1.53"
+  sha256 "fd471f14b899119765212f097cbb25226dc42eb2638901799eede56c0debf128"
 
   url "https://github.com/jeph/apollo/releases/download/v#{version}/apollo-v#{version}-macos-universal.dmg"
   name "Apollo"
@@ -14,8 +14,5 @@ cask "apollo" do
 
   uninstall quit: "io.jeph.apollo"
 
-  zap trash: [
-    "~/Library/Containers/io.jeph.apollo",
-    "~/Library/Preferences/io.jeph.apollo.plist",
-  ]
+  zap trash: "~/Library/Containers/io.jeph.apollo"
 end
