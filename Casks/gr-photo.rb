@@ -1,6 +1,6 @@
 cask "gr-photo" do
-  version "0.0.27"
-  sha256 "23c66aef78046e9b923f52d8168cd1ae6ac01d46f320017f3ad7e17474a8909d"
+  version "0.0.28"
+  sha256 "e307e76ad7e7d54532c1f8b5ea79c86e60287886572f9a212f7700b002e13a3d"
 
   url "https://github.com/jeph/gr-photo/releases/download/v#{version}/gr-photo-v#{version}.dmg"
   name "GR Photo"
